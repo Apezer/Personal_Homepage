@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 | Personal Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">首页</a></li>
+            <li><a href="#about">关于我</a></li>
+            <li><a href="#skills">技能</a></li>
+            <li><a href="#projects">项目</a></li>
+            <li><a href="#contact">联系</a></li>
+        </ul>
+        <div class="nav-right">
+            <label class="theme-switch" aria-label="切换主题">
+                <input type="checkbox" id="themeToggle">
+                <span class="switch-slider">
+                    <div class="sun-rays"></div>
+                    <div class="moon-craters"></div>
+                    <div class="stars">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </span>
+            </label>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页区域 -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>你好，我是 <span data-text="彭征">彭征</span></h1>
+                <p class="subtitle">全栈开发者 & 技术爱好者</p>
+                <p>热爱编程，专注于构建优雅、高效的应用程序。擅长嵌入式系统开发与网页开发，致力于用技术创造价值。</p>
+                <div>
+                    <a href="#contact" class="btn btn-primary">联系我</a>
+                    <a href="#projects" class="btn btn-accent">查看作品</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/Apezer" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://space.bilibili.com/1062914659?spm_id_from=333.1007.0.0" title="Bilibili" target="_blank"><i class="fab fa-bilibili"></i></a>
+                    <a href="https://apezer.github.io/" title="Blog" target="_blank"><i class="fas fa-book"></i></a>
+                    <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="avatar-wrapper">
+                    <img src="images/avatar.jpg" alt="个人头像" class="avatar">
+                    <img src="images/certificate.png" alt="证件照" class="avatar certificate">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <h2>关于<span>我</span></h2>
+            <p>了解更多关于我的背景和经历</p>
+        </div>
+        <div class="about-content fade-in">
+            <div class="about-image">
+                <div class="about-image-placeholder">🎯</div>
+            </div>
+            <div class="about-text">
+                <h3>智能制造工程学生</h3>
+                <p>我是南京工业大学智能制造工程专业的学生，预计2026年毕业。具有较强的动手能力和项目实践经验，能够独立完成复杂的编程开发与系统开发。</p>
+                <p>热爱编程和创新，擅长嵌入式系统开发、机器学习应用等领域。工作态度端正认真、敢于分析和解决问题，具有良好的团队合作精神和持续学习能力。</p>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <i class="fas fa-user"></i>
+                        <span>彭征</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>3057824443@qq.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>江西 吉安</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>智能制造工程·本科</span>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-primary">下载简历</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能区域 -->
+    <section class="skills" id="skills">
+        <div class="section-header">
+            <h2>我的<span>技能</span></h2>
+            <p>这些是我日常工作中使用的技术栈</p>
+        </div>
+        <div class="skills-container">
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                <h3>嵌入式系统</h3>
+                <p>深入理解微控制器原理，掌握嵌入式系统开发与优化</p>
+                <div class="skill-tags">
+                    <span class="skill-tag">STM32</span>
+                    <span class="skill-tag">51单片机</span>
+                    <span class="skill-tag">C/C++</span>
+                    <span class="skill-tag">UART</span>
+                    <span class="skill-tag">GPIO</span>
+                </div>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                <h3>编程与开发</h3>
+                <p>掌握多种编程语言，能够构建高效的应用程序</p>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">C/C++</span>
+                    <span class="skill-tag">QT</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">HTML/CSS</span>
+                </div>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fas fa-cube"></i></div>
+                <h3>CAD与工程设计</h3>
+                <p>熟练使用工程设计软件，支持产品设计与验证</p>
+                <div class="skill-tags">
+                    <span class="skill-tag">Solidworks</span>
+                    <span class="skill-tag">CAD制图</span>
+                    <span class="skill-tag">PCB设计</span>
+                    <span class="skill-tag">AD</span>
+                    <span class="skill-tag">仿真</span>
+                </div>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                <h3>AI与大模型</h3>
+                <p>研究和应用大语言模型技术，构建智能系统</p>
+                <div class="skill-tags">
+                    <span class="skill-tag">RAG系统</span>
+                    <span class="skill-tag">LLM集成</span>
+                    <span class="skill-tag">LangChain</span>
+                    <span class="skill-tag">ChromaDB</span>
+                    <span class="skill-tag">API应用</span>
+                </div>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fas fa-camera"></i></div>
+                <h3>摄影</h3>
+                <p>热爱用相机捕捉自然之美，主要专注于风光摄影和人像摄影领域</p>
+                <div class="skill-tags">
+                    <span class="skill-tag">风光摄影</span>
+                    <span class="skill-tag">人像摄影</span>
+                    <span class="skill-tag">构图与色彩</span>
+                    <span class="skill-tag">后期调色</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目区域 -->
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <h2>我的<span>项目</span></h2>
+            <p>这里展示了我的一些代表性作品</p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card fade-in">
+                <div class="project-image">🤖</div>
+                <div class="project-info">
+                    <h3>起重机安全智能控制平台</h3>
+                    <p>基于大模型的起重机安全领域智能指挥系统，整合国家标准与事故案例，采用PyBullet物理引擎进行三维仿真</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">LLM</span>
+                        <span class="project-tag">PyBullet</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> 源码</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> 演示</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in">
+                <div class="project-image">🚁</div>
+                <div class="project-info">
+                    <h3>四旋翼无人机自主避障系统</h3>
+                    <p>省级创新创业项目，实现复杂环境下的自主导航和碰撞规避能力</p>
+                    <div class="project-tags">
+                        <span class="project-tag">无人机</span>
+                        <span class="project-tag">OpenCV</span>
+                        <span class="project-tag">自主导航</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> 源码</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> 演示</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in">
+                <div class="project-image">🏓</div>
+                <div class="project-info">
+                    <h3>低成本乒乓收集小车</h3>
+                    <p>基于STM32+OpenMV的智能小车，实现乒乓球检测定位与自动追踪控制</p>
+                    <div class="project-tags">
+                        <span class="project-tag">STM32</span>
+                        <span class="project-tag">OpenMV</span>
+                        <span class="project-tag">计算机视觉</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Apezer/AutoPingPongCollector" target="_blank"><i class="fab fa-github"></i> 源码</a>
+                        <a href="images/pingpong-demo.mp4" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in">
+                <div class="project-image">🛠️</div>
+                <div class="project-info">
+                    <h3>ZhengToolStudio在线小工具网站</h3>
+                    <p>现代化在线工具集合平台，采用 Material Design 3 设计，提供无广告、无干扰的纯净用户体验</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">WebSocket</span>
+                        <span class="project-tag">Material Design 3</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Apezer/ZhengToolStudio" target="_blank"><i class="fab fa-github"></i> 源码</a>
+                        <a href="http://101.37.158.122/" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in">
+                <div class="project-image">🚗</div>
+                <div class="project-info">
+                    <h3>独立设计机器人</h3>
+                    <p>从设计到制造的完整机器人项目，采用 CAD 设计机器人底盘结构，使用 STM32F103RCT6 主控芯片设计定制开发板，由嘉立创制造，实现完整的机电一体化系统</p>
+                    <div class="project-tags">
+                        <span class="project-tag">CAD</span>
+                        <span class="project-tag">PCB 设计</span>
+                        <span class="project-tag">机器人</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://www.bilibili.com/video/BV1NUzRYTEe9/?spm_id_from=333.1387.0.0&vd_source=0b8d34a18b27767aa00f99d5023ee5ba" target="_blank"><i class="fab fa-bilibili"></i> 演示</a>
+                        <a href="#" onclick="openPcbModal(); return false;"><i class="fas fa-image"></i> 预览开发板</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系区域 -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <h2>联系<span>我</span></h2>
+            <p>有任何问题或合作意向，欢迎随时联系我</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info fade-in">
+                <h3>让我们一起交流</h3>
+                <p>无论是项目合作、技术交流还是其他任何事情，都欢迎与我联系。我会尽快回复您的消息。</p>
+                <div class="contact-item">
+                    <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-item-text">
+                        <h4>邮箱</h4>
+                        <p>3057824443@qq.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-item-text">
+                        <h4>电话</h4>
+                        <p>17710635120</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-item-text">
+                        <h4>地址</h4>
+                        <p>中国 江西省 吉安市</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form fade-in">
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" placeholder="请输入您的姓名">
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱</label>
+                    <input type="email" id="email" placeholder="请输入您的邮箱">
+                </div>
+                <div class="form-group">
+                    <label for="message">留言</label>
+                    <textarea id="message" placeholder="请输入您的留言内容"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">发送消息</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Portfolio</div>
+            <div class="footer-social">
+                <a href="https://github.com/Apezer" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://space.bilibili.com/1062914659?spm_id_from=333.1007.0.0" title="Bilibili" target="_blank"><i class="fab fa-bilibili"></i></a>
+                <a href="https://apezer.github.io/" title="Blog" target="_blank"><i class="fas fa-book"></i></a>
+                <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+            </div>
+            <p class="footer-motto"><span class="motto-text">永远相信美好的事情即将发生</span> <span class="motto-sparkle">✨</span></p>
+            <p class="footer-text">© 2026 彭征. All rights reserved. Made with ❤️</p>
+            <p class="footer-icp"><a href="https://beian.miit.gov.cn" target="_blank">赣ICP备2026004019号-1</a></p>
+        </div>
+    </footer>
+
+    <!-- PCB 开发板预览模态框 -->
+    <div id="pcbModal" class="pcb-modal">
+        <div class="pcb-modal-content">
+            <span class="pcb-modal-close" onclick="closePcbModal()">&times;</span>
+            <div class="pcb-images-container">
+                <img src="images/pcb-board.png" alt="开发板正面" class="pcb-modal-image">
+                <img src="images/pcb-board2.png" alt="开发板背面" class="pcb-modal-image">
+                <img src="images/pcb-board3.jpg" alt="开发板实物图" class="pcb-modal-image">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
