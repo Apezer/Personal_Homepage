@@ -6,7 +6,7 @@
     <title>个人主页 | Personal Website</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=10">
 </head>
 <body>
     <!-- 导航栏 -->
@@ -16,7 +16,8 @@
             <li><a href="#home">首页</a></li>
             <li><a href="#about">关于我</a></li>
             <li><a href="#skills">技能</a></li>
-            <li><a href="#projects">项目</a></li>
+            <li><a href="#projects">项目详情</a></li>
+            <li><a href="#showcase">作品</a></li>
             <li><a href="#contact">联系</a></li>
         </ul>
         <div class="nav-right">
@@ -49,7 +50,7 @@
                 <p>热爱编程，专注于构建优雅、高效的应用程序。擅长嵌入式系统开发与网页开发，致力于用技术创造价值。</p>
                 <div>
                     <a href="#contact" class="btn btn-primary">联系我</a>
-                    <a href="#projects" class="btn btn-accent">查看作品</a>
+                    <a href="#showcase" class="btn btn-accent">查看作品</a>
                 </div>
                 <div class="social-links">
                     <a href="https://github.com/Apezer" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
@@ -263,6 +264,19 @@
         </div>
     </section>
 
+    <!-- 作品视觉展示区域 -->
+    <section class="work-showcase" id="showcase">
+        <div class="section-header">
+            <span class="section-eyebrow">SELECTED WORKS</span>
+            <h2>作品<span>实拍</span></h2>
+            <p>通过作品照片与设计细节，更直观地了解我的项目成果</p>
+        </div>
+        <div class="showcase-marquee fade-in" aria-label="作品图片自动轮播">
+            <div class="showcase-track" id="showcaseTrack"></div>
+        </div>
+        <p class="showcase-tip"><i class="fas fa-arrow-up-right-from-square"></i> 33 张作品照片自动流动，悬停可暂停，点击可查看大图</p>
+    </section>
+
     <!-- 联系区域 -->
     <section class="contact" id="contact">
         <div class="section-header">
@@ -334,13 +348,22 @@
         <div class="pcb-modal-content">
             <span class="pcb-modal-close" onclick="closePcbModal()">&times;</span>
             <div class="pcb-images-container">
-                <img src="images/pcb-board.png" alt="开发板正面" class="pcb-modal-image">
-                <img src="images/pcb-board2.png" alt="开发板背面" class="pcb-modal-image">
-                <img src="images/pcb-board3.jpg" alt="开发板实物图" class="pcb-modal-image">
+                <img src="images/pcb-board.png" alt="开发板正面" class="pcb-modal-image" loading="lazy">
+                <img src="images/pcb-board2.png" alt="开发板背面" class="pcb-modal-image" loading="lazy">
+                <img src="images/pcb-board3.jpg" alt="开发板实物图" class="pcb-modal-image" loading="lazy">
             </div>
         </div>
     </div>
 
-    <script src="js/script.js"></script>
+    <!-- 单张作品图片预览 -->
+    <div id="galleryModal" class="pcb-modal" role="dialog" aria-modal="true" aria-label="作品图片预览" aria-hidden="true">
+        <div class="gallery-modal-content">
+            <button class="pcb-modal-close" type="button" onclick="closeGalleryModal()" aria-label="关闭图片预览">&times;</button>
+            <img id="galleryModalImage" class="gallery-modal-image" src="" alt="">
+            <p id="galleryModalCaption" class="gallery-modal-caption"></p>
+        </div>
+    </div>
+
+    <script src="js/script.js?v=3"></script>
 </body>
 </html>

@@ -38,6 +38,46 @@ const observer = new IntersectionObserver((entries) => {
 
 fadeElements.forEach(el => observer.observe(el));
 
+// 作品照片流动画廊
+const showcaseImages = Array.from({ length: 33 }, (_, index) => ({
+    src: `images/showcase/work-${String(index + 1).padStart(2, '0')}.webp`,
+    title: `作品照片 ${String(index + 1).padStart(2, '0')}`
+}));
+
+const showcaseTrack = document.getElementById('showcaseTrack');
+
+function createShowcaseSlide(image, index, isDuplicate = false) {
+    const slide = document.createElement('button');
+    slide.className = 'showcase-slide';
+    slide.type = 'button';
+
+    if (isDuplicate) {
+        slide.tabIndex = -1;
+        slide.setAttribute('aria-hidden', 'true');
+    } else {
+        slide.setAttribute('aria-label', `查看${image.title}大图`);
+    }
+    slide.addEventListener('click', () => openGalleryImage(image, index));
+
+    const photo = document.createElement('img');
+    photo.src = image.src;
+    photo.alt = isDuplicate ? '' : image.title;
+    photo.loading = 'lazy';
+
+    slide.appendChild(photo);
+    return slide;
+}
+
+if (showcaseTrack) {
+    showcaseImages.forEach((image, index) => {
+        showcaseTrack.appendChild(createShowcaseSlide(image, index));
+    });
+    showcaseImages.forEach((image, index) => {
+        showcaseTrack.appendChild(createShowcaseSlide(image, index, true));
+    });
+    showcaseTrack.style.animationDuration = `${showcaseImages.length * 4.5}s`;
+}
+
 // 表单提交
 document.querySelector('.contact-form').addEventListener('submit', (e) => {
     e.preventDefault();
@@ -92,10 +132,36 @@ function closePcbModal() {
     document.body.style.overflow = 'auto';
 }
 
+function openGalleryImage(image, index) {
+    const modal = document.getElementById('galleryModal');
+    const modalImage = document.getElementById('galleryModalImage');
+    const modalCaption = document.getElementById('galleryModalCaption');
+
+    modalImage.src = image.src;
+    modalImage.alt = image.title;
+    modalCaption.textContent = `${String(index + 1).padStart(2, '0')} / 33 · ${image.title}`;
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeGalleryModal() {
+    const modal = document.getElementById('galleryModal');
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = 'auto';
+}
+
 // 点击模态框背景关闭
 document.getElementById('pcbModal').addEventListener('click', (e) => {
     if (e.target.id === 'pcbModal') {
         closePcbModal();
+    }
+});
+
+document.getElementById('galleryModal').addEventListener('click', (e) => {
+    if (e.target.id === 'galleryModal') {
+        closeGalleryModal();
     }
 });
 
@@ -105,6 +171,11 @@ document.addEventListener('keydown', (e) => {
         const modal = document.getElementById('pcbModal');
         if (modal.classList.contains('show')) {
             closePcbModal();
+        }
+
+        const galleryModal = document.getElementById('galleryModal');
+        if (galleryModal.classList.contains('show')) {
+            closeGalleryModal();
         }
     }
 });
